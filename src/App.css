@@ -1,0 +1,31 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  background-color: #bf5091ae;
+  color: #ffffff;
+}
+.booksies{
+  color:pink;
+  max-width: 1170px;
+  margin: 5rem;
+  display: grid;
+  gap:2rem;
+}
+@media screen and (min-width :768px){
+  .booksies{
+    grid-template-columns: repeat(3, 1fr)};
+  }
+
+  .bookList{
+    background-color: rgb(190, 90, 117);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+  }
+  .bookList h1{
+    margin-top: 1 rem;
+    font-size: 35px;
+  }
